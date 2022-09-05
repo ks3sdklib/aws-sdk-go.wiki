@@ -112,6 +112,8 @@ go get github.com/ks3sdklib/aws-sdk-go
 
      Logger:os.Stdout,//打日志的位置
 
+     DomainMode:       true, //是否开启自定义bucket绑定域名，当开启时 S3ForcePathStyle 参数不生效。
+
      })
 
 
