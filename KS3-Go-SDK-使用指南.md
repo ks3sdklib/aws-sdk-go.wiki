@@ -105,7 +105,7 @@ go get github.com/ks3sdklib/aws-sdk-go
      DisableSSL:true,//是否禁用https
 
      LogLevel:1,//是否开启日志,0为关闭日志，1为开启日志
-
+     //如果此参数没生效，建议更新到最新的版本(>=1.0.21)即可。
      S3ForcePathStyle:false,//是否强制使用path style方式访问,默认不使用，true开启
 
      LogHTTPBody:true,//是否把HTTP请求body打入日志
